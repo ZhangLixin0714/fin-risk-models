@@ -18,6 +18,13 @@ Each model includes:
 
 ---
 
+## Research publications and companion benchmarks
+
+- [Explainable loan risk (2025)](https://doi.org/10.1145/3729706.3729742) — [reference notebook](research/loan-risk/loan-risk.ipynb)
+- [Credit card fraud detection (2025)](https://doi.org/10.54254/2755-2721/2025.AST27335) — [reference notebook](research/card-fraud/card-fraud.ipynb)
+
+See [Research documentation](research/README.md) for dataset requirements, reproducibility limits, and evaluation safeguards. These are new reference implementations, not verified reproductions of the original experiments. Cite the [software](CITATION.cff) if using repository code, and the relevant paper if using its research.
+
 ## 📦 Available Models
 
 | Date | Model Title | Description |
@@ -72,4 +79,4 @@ This project is licensed under the Apache 2.0 License — feel free to adapt and
 ## 👤 Author
 
 Maintained by [@ZhangLixin0714](https://github.com/ZhangLixin0714)  
-I work at the intersection of **risk modeling**, **regulatory tech**, and **AI for finance**, and share these models in support of community growth and my NIW petition. Feedback and contributions are welcome!
+I work at the intersection of **risk modeling**, **regulatory tech**, and **AI for finance**, and share these models in support of reproducible research and community knowledge-sharing. Feedback and contributions are welcome!
