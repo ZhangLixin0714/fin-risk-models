@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Cite this repository when using its code. Cite the relevant paper separately when using or discussing its research."
+title: "FinRiskLab Financial Risk Models"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Lixin
+    orcid: "https://orcid.org/0009-0005-0410-1778"
+repository-code: "https://github.com/ZhangLixin0714/fin-risk-models"
+url: "https://finrisklab.dev/"
+license: Apache-2.0
+references:
+  - type: conference-paper
+    title: "Using Explainable Machine Learning to Predict Loan Risk in Consumer Finance"
+    authors:
+      - family-names: Zhang
+        given-names: Lixin
+    year: 2025
+    doi: "10.1145/3729706.3729742"
+  - type: article
+    title: "Credit Card Fraud Detection Based on Machine Learning Algorithms"
+    authors:
+      - family-names: Zhang
+        given-names: Lixin
+    year: 2025
+    doi: "10.54254/2755-2721/2025.AST27335"

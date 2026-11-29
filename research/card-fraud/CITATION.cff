@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite this software if you use its implementation; cite the paper separately when discussing the published research."
+title: "FinRiskLab Card Fraud Reference Benchmark"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Lixin
+    orcid: "https://orcid.org/0009-0005-0410-1778"
+repository-code: "https://github.com/ZhangLixin0714/fin-risk-models"
+license: Apache-2.0
+references:
+  - type: article
+    title: "Credit Card Fraud Detection Based on Machine Learning Algorithms"
+    authors:
+      - family-names: Zhang
+        given-names: Lixin
+    year: 2025
+    doi: "10.54254/2755-2721/2025.AST27335"
