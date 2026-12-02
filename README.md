@@ -25,6 +25,10 @@ Each model includes:
 
 See [Research documentation](research/README.md) for dataset requirements, reproducibility limits, and evaluation safeguards. These are new reference implementations, not verified reproductions of the original experiments. Cite the [software](CITATION.cff) if using repository code, and the relevant paper if using its research.
 
+## Regulatory research and public comments
+
+- [Risk-Based Customer Due Diligence — FinCEN public comment (2026)](research/fincen-cdd-2026/README.md): independent technical submission confirmed December 2, 2026; agency review and official public posting pending.
+
 ## 📦 Available Models
 
 | Date | Model Title | Description |
