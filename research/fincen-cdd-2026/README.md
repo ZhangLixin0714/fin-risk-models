@@ -1,28 +1,37 @@
 # Risk-Based Customer Due Diligence: Maintaining Control Effectiveness While Reducing Redundant Verification
 
-**Lixin Zhang, FRM | Independent financial risk researcher | FinRiskLab**
+Lixin Zhang, FRM — Independent Financial Risk Researcher, FinRiskLab
 
 ## Regulatory submission
 
-An independent technical public comment and companion technical appendix were submitted on December 2, 2026 to the Financial Crimes Enforcement Network (FinCEN), U.S. Department of the Treasury, in response to *Customer Due Diligence Requirements for Covered Financial Institutions*.
+The independent technical public comment and companion technical appendix were submitted to FinCEN, U.S. Department of the Treasury, on December 2, 2026, in response to *Customer Due Diligence Requirements for Covered Financial Institutions* (Docket FINCEN-2026-0298; RIN 1506-AB78). Submission was confirmed; official public posting and policy adoption had not been verified as of that date. [Official rulemaking docket](https://www.regulations.gov/docket/FINCEN-2026-0298). No agency endorsement or independent empirical validation is claimed.
 
-- Docket: FINCEN-2026-0298; RIN: 1506-AB78
-- [Proposed rule and public docket](https://www.regulations.gov/docket/FINCEN-2026-0298)
-- Status: submission confirmed; agency review and public posting pending as of December 2, 2026.
-- The comment and technical appendix are 8 and 13 pages respectively. Official individual-comment and attachment links will be added once public posting is verified.
+- [Public comment (8 pages)](documents/FinRiskLab_FinCEN_Public_Comment_Submission.pdf)
+- [Technical appendix (13 pages)](documents/FinRiskLab_FinCEN_Technical_Appendix_Submission.pdf)
 
-## Research scope
+The PDFs are unmodified copies of the latest submission versions retained in the conversation archive; their file sizes agree with the submission interface. The agency-hosted copies have not yet been verified. Statements in the submitted PDFs about the publication status of research files refer to the status at submission, not to later dissemination.
 
-The comment addresses Questions 4, 9 and 10 and Section IX, distinguishing unnecessary repeat verification from necessary risk-based reassessment. The analysis emphasizes reliable customer-account mapping, acknowledged event handoffs, documented decisions and independent control evaluation. It supports technology-neutral implementation rather than a mandated model, vendor or continuous external-data feed.
+## Scope and limitations
 
-The evidence includes a deterministic convenience slice of 1,000 Companies House PSC records, ten selected SEC filings, a limited GLEIF extract, six public enforcement actions involving five institutions, industry input and 25 fictional control-test scenarios. The cost model distinguishes pre-relief rules from current practice under FIN-2026-R001 and the proposed rule; the scenarios are hypothetical, not measured bank costs.
+The research addresses Q4 (reassessment triggers), Q9 (risk-based information collection), Q10 (confirmation records), and Section IX (incremental burden and control effectiveness). It emphasizes technology-neutral implementation, known-fact timing, traceable decisions and independent testing. The evidence includes 1,000 convenience-sampled Companies House PSC records, ten selected SEC filings, a limited GLEIF extract, six public enforcement actions involving five institutions, a 25-scenario fictional test harness, and hypothetical cost sensitivity calculations.
 
-## Evidence limits
+Only fictional test records and hypothetical cost inputs, outputs, and workbook are distributed in this companion package. Public registry extracts, original source documents, detailed evidence matrices, internal logs, private correspondence, tracking receipts, and historical drafts are excluded. The complete retained archive is not publicly distributed. This package therefore supports reproduction of the scripted tests and illustrative costs, not full independent reproduction of the public-data evidence analysis or validation of actual bank control effectiveness. The original study does not estimate real bank awareness lag, population prevalence, or realized industry cost savings.
 
-The public data do not establish bank awareness timestamps or real bank control outcomes. The synthetic scenarios test scripted logic only. The convenience sample is not population-representative. Submission does not establish FinCEN endorsement, policy adoption, or independent empirical validation.
+## Reproduce the companion tests and cost arithmetic
 
-The original research archive is retained separately. This page records the submission; it does not yet distribute the project scripts, data or PDFs. A privacy-minimized companion release can be added separately.
+Requires Python 3.10+; both scripts use the standard library. From the repository project directory:
 
-This work is conducted in a personal capacity and does not represent the views of any employer or financial institution. No confidential employer or customer information was used.
+```sh
+python sixth_stage/scripts/cdd_control_test_final.py
+python sixth_stage/scripts/cdd_cost_scenario_analysis_final.py
+```
 
-[FinRiskLab](https://finrisklab.dev/)
+The control script uses `sixth_stage/derived/synthetic_cdd_test_scenarios_final.csv`, writes `cdd_control_test_results_final.csv` and `cdd_control_test_run_final.log` to the same directory, and exits nonzero if any assertion fails. The expected run is 25 passed and 0 failed. The cost script retains its historical output naming (`cost_scenario_inputs_v2.csv`, `cost_scenario_results_v2.csv`, `cost_scenario_source_notes_v2.csv`). Its scenario parameters are embedded in the script and correspond to the archived `cost_scenario_inputs_final.csv`; changing only the archived CSV will not change the script's assumptions. The final Excel workbook is in `sixth_stage/deliverables/`. The script calculates costs relative to the current relief baseline, and all assumptions are illustrative. The synthetic tests and cost script were rerun successfully from extracted copies on December 2, 2026; retained result and log bytes matched for the included outputs. The 25 tests assess predetermined logic only, not real-world detection performance or compliance effectiveness. No new research or changes to original code were made.
+
+Verify `SHA256SUMS.txt` from the project directory using `sha256sum -c SHA256SUMS.txt` before running the scripts; the scripts can overwrite their own outputs. The manifest covers only the public companion files, not the full retained project archive.
+
+## Citation
+
+Zhang, L. (2026). *Risk-Based Customer Due Diligence: Maintaining Control Effectiveness While Reducing Redundant Verification*. Independent technical public comment and technical appendix submitted to FinCEN, December 2, 2026, Docket FINCEN-2026-0298. See `CITATION.cff` for companion citation metadata. Official comment and attachment identifiers should be added only after public posting is verified.
+
+This is independent research conducted in a personal capacity, not on behalf of any employer or financial institution. No confidential employer or customer information was used. [FinRiskLab](https://finrisklab.dev/).

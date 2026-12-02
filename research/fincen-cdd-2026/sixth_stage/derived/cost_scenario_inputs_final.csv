@@ -1,0 +1,4 @@
+﻿scenario,potential_repeat_openings_pre_relief,relief_already_adopted_share,proposal_incremental_adoption_gap_share,hypothetical_repeat_check_minutes,hypothetical_exception_rate,hypothetical_exception_minutes,hypothetical_loaded_hourly_labor_usd,hypothetical_annual_vendor_cost_usd,hypothetical_one_time_system_cost_usd,hypothetical_annual_system_maintenance_usd,hypothetical_annual_training_usd,hypothetical_annual_independent_testing_usd
+Low illustration,2500,0.7,0.25,15,0.1,90,45,10000,100000,15000,5000,3000
+Base illustration,10000,0.5,0.5,25,0.08,120,60,50000,300000,60000,18000,12000
+High illustration,50000,0.2,0.6,40,0.15,180,80,200000,1000000,250000,90000,60000

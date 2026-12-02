@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this research companion, please cite the author and the associated FinCEN public comment."
+title: "Risk-Based Customer Due Diligence: Maintaining Control Effectiveness While Reducing Redundant Verification"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Zhang
+    given-names: Lixin
+url: "https://finrisklab.dev/"
+repository-code: "https://github.com/ZhangLixin0714/fin-risk-models"
+abstract: "Companion synthetic control-design tests and hypothetical cost sensitivity calculations for an independent FinCEN CDD public comment submitted on December 2, 2026, Docket FINCEN-2026-0298. Not empirical validation of actual bank outcomes."

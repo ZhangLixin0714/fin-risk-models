@@ -1,0 +1,10 @@
+{
+  "input": "derived/synthetic_cdd_test_scenarios_final.csv",
+  "output": "derived/cdd_control_test_results_final.csv",
+  "synthetic_scenarios": 25,
+  "assertions_passed": 25,
+  "assertions_failed": 0,
+  "failed_scenario_ids": [],
+  "result": "PASS",
+  "scope": "Fictional records only; validates expected scripted behavior, not actual bank controls, accuracy, or outcomes."
+}
