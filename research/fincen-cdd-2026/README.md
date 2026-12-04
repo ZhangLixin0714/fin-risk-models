@@ -4,12 +4,12 @@ Lixin Zhang, FRM — Independent Financial Risk Researcher, FinRiskLab
 
 ## Regulatory submission
 
-The independent technical public comment and companion technical appendix were submitted to FinCEN, U.S. Department of the Treasury, on December 2, 2026, in response to *Customer Due Diligence Requirements for Covered Financial Institutions* (Docket FINCEN-2026-0298; RIN 1506-AB78). Submission was confirmed; official public posting and policy adoption had not been verified as of that date. [Official rulemaking docket](https://www.regulations.gov/docket/FINCEN-2026-0298). No agency endorsement or independent empirical validation is claimed.
+The independent technical public comment and companion technical appendix were submitted to FinCEN, U.S. Department of the Treasury, on December 2, 2026, in response to *Customer Due Diligence Requirements for Covered Financial Institutions* (Docket FINCEN-2026-0298; RIN 1506-AB78). The official Regulations.gov record lists the public comment as **FINCEN-2026-0298-0023**, received December 2, 2026, and displays two attachments: the public comment and technical appendix. [Official public comment record](https://www.regulations.gov/comment/FINCEN-2026-0298-0023). The submission tracking number is **mx6-3271-1880**; it is distinct from the public Comment ID. Public posting does not imply agency endorsement or policy adoption.
 
 - [Public comment (8 pages)](documents/FinRiskLab_FinCEN_Public_Comment_Submission.pdf)
 - [Technical appendix (13 pages)](documents/FinRiskLab_FinCEN_Technical_Appendix_Submission.pdf)
 
-The PDFs are unmodified copies of the latest submission versions retained in the conversation archive; their file sizes agree with the submission interface. The agency-hosted copies have not yet been verified. Statements in the submitted PDFs about the publication status of research files refer to the status at submission, not to later dissemination.
+The official record displays both attachment entries. This repository's copies remain the submitted files; their bytes have not been independently compared against downloads from Regulations.gov. Statements in the submitted PDFs about the publication status of research files refer to the status at submission, not to later dissemination.
 
 ## Scope and limitations
 
@@ -32,6 +32,6 @@ Verify `SHA256SUMS.txt` from the project directory using `sha256sum -c SHA256SUM
 
 ## Citation
 
-Zhang, L. (2026). *Risk-Based Customer Due Diligence: Maintaining Control Effectiveness While Reducing Redundant Verification*. Independent technical public comment and technical appendix submitted to FinCEN, December 2, 2026, Docket FINCEN-2026-0298. See `CITATION.cff` for companion citation metadata. Official comment and attachment identifiers should be added only after public posting is verified.
+Zhang, L. (2026). *Risk-Based Customer Due Diligence: Maintaining Control Effectiveness While Reducing Redundant Verification*. Independent technical public comment and technical appendix submitted to FinCEN, December 2, 2026, Docket FINCEN-2026-0298, public Comment ID FINCEN-2026-0298-0023. See `CITATION.cff` for companion citation metadata.
 
 This is independent research conducted in a personal capacity, not on behalf of any employer or financial institution. No confidential employer or customer information was used. [FinRiskLab](https://finrisklab.dev/).
