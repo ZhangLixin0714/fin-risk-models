@@ -39,7 +39,7 @@ Public docketing confirms receipt/public listing only. It does not imply FinCEN 
 
 ## Risk Monitoring Model Library
 
-The existing financial risk monitoring model library remains available below. The index currently contains 7426 model entries as of December 6, 2026. Model folders and links are retained in place.
+The existing financial risk monitoring model library remains available below and is continuously expanded. Model folders and links are retained in place.
 
 ## 📦 Available Models
 
