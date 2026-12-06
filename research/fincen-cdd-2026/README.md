@@ -30,6 +30,9 @@ The control script uses `sixth_stage/derived/synthetic_cdd_test_scenarios_final.
 
 Verify `SHA256SUMS.txt` from the project directory using `sha256sum -c SHA256SUMS.txt` before running the scripts; the scripts can overwrite their own outputs. The manifest covers only the public companion files, not the full retained project archive.
 
+The manifest is the integrity record for the immutable `fincen-cdd-2026-v1.0.0` ZIP, not a checksum manifest for every later `main`-branch state. After that release, this project README was updated to add the official public Comment ID; its current `main` copy therefore differs from the archived README. All other released project files remain byte-for-byte unchanged. Run `sha256sum -c SHA256SUMS.txt` against the extracted v1.0.0 ZIP to verify the 13 manifest-listed files; the manifest does not hash itself.
+
+
 ## Citation
 
 Zhang, L. (2026). *Risk-Based Customer Due Diligence: Maintaining Control Effectiveness While Reducing Redundant Verification*. Independent technical public comment and technical appendix submitted to FinCEN, December 2, 2026, Docket FINCEN-2026-0298, public Comment ID FINCEN-2026-0298-0023. See `CITATION.cff` for companion citation metadata.
