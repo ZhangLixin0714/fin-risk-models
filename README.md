@@ -1,33 +1,45 @@
-# fin-risk-models
+# FinRiskLab — Open Research Repository for Financial Risk Analytics, Auditing and Regulatory Technology
 
-**Open-source SQL and AI-based models for financial risk detection, fraud analytics, and regulatory compliance.**
+An independent research repository connecting explainable machine learning, financial risk monitoring, graph-based auditing, and regulatory intelligence through transparent and evidence-based analytical methods.
 
-This repository curates a collection of practical, modular, and ready-to-use models for identifying financial risks across domains like:
+## About FinRiskLab
 
-- ✅ Fraudulent lending behavior
-- ✅ Anti-money laundering (AML)
-- ✅ Credit risk concentration
-- ✅ Transaction network anomalies
-- ✅ Graph-based customer relationship risk
+FinRiskLab is the independent research work of Lixin Zhang, FRM. The repository brings together public research materials, reproducible companion benchmarks, regulatory research, and a practical risk-monitoring model library. It does not represent an employer, financial institution, regulator, or university.
 
-Each model includes:
-- Well-documented SQL logic or algorithm
-- A sample use case or detection scenario
-- Parameters you can adjust
-- English markdown explanation (and optionally citations)
+Website: [finrisklab.dev](https://finrisklab.dev)
 
----
+## Research Areas
 
-## Research publications and companion benchmarks
+- Explainable AI and consumer credit risk
+- Financial risk analytics and fraud detection
+- Graph-based financial auditing (research direction; no unpublished internal materials are included)
+- Regulatory technology and evidence-based risk assessment
 
-- [Explainable loan risk (2025)](https://doi.org/10.1145/3729706.3729742) — [reference notebook](research/loan-risk/loan-risk.ipynb)
-- [Credit card fraud detection (2025)](https://doi.org/10.54254/2755-2721/2025.AST27335) — [reference notebook](research/card-fraud/card-fraud.ipynb)
+Research areas describe current interests. Completed public outputs are identified separately below.
 
-See [Research documentation](research/README.md) for dataset requirements, reproducibility limits, and evaluation safeguards. These are new reference implementations, not verified reproductions of the original experiments. Cite the [software](CITATION.cff) if using repository code, and the relevant paper if using its research.
+## Research Publications and Companion Benchmarks
 
-## Regulatory research and public comments
+- **Using Explainable Machine Learning to Predict Loan Risk in Consumer Finance** (2025), DOI: [10.1145/3729706.3729742](https://doi.org/10.1145/3729706.3729742). [Paper record](https://finrisklab.dev/publications/explainable-loan-risk-2025.html) · [Reconstructed Home Credit benchmark](research/loan-risk/README.md) · [GitHub notebook](research/loan-risk/loan-risk.ipynb) · [Kaggle saved run](https://www.kaggle.com/code/zhanglixin0714/explainable-credit-risk-lgbm-catboost-shap).
+- **Credit Card Fraud Detection Based on Machine Learning Algorithms** (2025), DOI: [10.54254/2755-2721/2025.AST27335](https://doi.org/10.54254/2755-2721/2025.AST27335). [Paper record](https://finrisklab.dev/publications/credit-card-fraud-2025.html) · [Reconstructed card-fraud benchmark](research/card-fraud/README.md) · [GitHub notebook](research/card-fraud/card-fraud.ipynb) · [Kaggle saved run](https://www.kaggle.com/code/zhanglixin0714/credit-card-fraud-leakage-aware-benchmark).
 
-- [Risk-Based Customer Due Diligence — FinCEN public comment (2026)](research/fincen-cdd-2026/README.md): independent technical submission confirmed December 2, 2026; agency review and official public posting pending.
+The Kaggle benchmarks are reconstructed reference implementations, not exact reproductions of the papers. They use separately described public data and evaluation designs; see the project notes for run dates, metrics, reproducibility scope, and limitations.
+
+## Regulatory Research and Public Comments
+
+**Risk-Based Customer Due Diligence: Maintaining Control Effectiveness While Reducing Redundant Verification** — independent technical public comment submitted to FinCEN on December 2, 2026, and publicly listed as Comment **FINCEN-2026-0298-0023**.
+
+- Docket: [FINCEN-2026-0298](https://www.regulations.gov/docket/FINCEN-2026-0298/comments) · RIN 1506-AB78
+- [Official public comment record](https://www.regulations.gov/comment/FINCEN-2026-0298-0023)
+- [Research directory and evidence notes](research/fincen-cdd-2026/README.md)
+- [Public Comment PDF](research/fincen-cdd-2026/documents/FinRiskLab_FinCEN_Public_Comment_Submission.pdf)
+- [Technical Appendix PDF](research/fincen-cdd-2026/documents/FinRiskLab_FinCEN_Technical_Appendix_Submission.pdf)
+- [Release v1.0.0](https://github.com/ZhangLixin0714/fin-risk-models/releases/tag/fincen-cdd-2026-v1.0.0) · [Versioned research package ZIP](https://github.com/ZhangLixin0714/fin-risk-models/releases/download/fincen-cdd-2026-v1.0.0/FinRiskLab_FinCEN_Public_Research_v1.0.0.zip)
+
+Public docketing confirms receipt/public listing only. It does not imply FinCEN endorsement, adoption, or validation of the analysis.
+
+## Risk Monitoring Model Library
+
+The existing financial risk monitoring model library remains available below. The index currently contains 7426 model entries as of December 6, 2026. Model folders and links are retained in place.
 
 ## 📦 Available Models
 
@@ -64,23 +76,40 @@ _(New models added daily. See commit history or Releases for changelog.)_
 
 ---
 
-## 📌 How to Use
+## Research Roadmap
 
-Clone or download individual model folders. Each one includes:
-- `.sql` (or `.ipynb`) — the core logic
-- `README.md` — usage and explanation
+Planned research directions, not completed or released results:
 
-If you find these useful, please ⭐️ the repo or cite it in your work.
+1. Accounting-Aware Fund-Flow Graph / Graph-Based Financial Auditing
+2. SEC AAER and XBRL Financial Misconduct Benchmark
+3. Regulatory Enforcement Analytics
 
----
+No internal bank audit report, customer or transaction data, internal SQL, or private evidence matrix is included.
 
-## 📖 License
+## Reproducibility and Research Integrity
 
-This project is licensed under the Apache 2.0 License — feel free to adapt and reuse with attribution.
+Project READMEs identify data provenance, licensing considerations, execution instructions, evaluation scope, and known limitations. Public datasets remain subject to their own terms. A reproducible script or notebook does not by itself establish independent validation or real-world institutional effectiveness. Synthetic-data tests are labeled as such.
 
----
+See [research release guidelines](research/RESEARCH_RELEASE_GUIDELINES.md) for project statuses and publication practices.
 
-## 👤 Author
+## How to Cite
 
-Maintained by [@ZhangLixin0714](https://github.com/ZhangLixin0714)  
-I work at the intersection of **risk modeling**, **regulatory tech**, and **AI for finance**, and share these models in support of reproducible research and community knowledge-sharing. Feedback and contributions are welcome!
+- **Repository software:** use the repository [CITATION.cff](CITATION.cff) when reusing its code.
+- **Published paper:** cite the relevant DOI-listed publication for its specific research claims.
+- **Regulatory comment:** cite the official Regulations.gov record and the relevant released document when discussing the submission.
+- **Companion notebook:** cite the project-specific software record or public notebook when reusing that implementation. Do not treat the related paper as a citation for code it did not provide.
+
+## License
+
+The repository's code is licensed under [Apache License 2.0](LICENSE). This does not relicense third-party datasets or publisher materials; check each source's terms.
+
+## Author and Academic Contact
+
+**Lixin Zhang, FRM** — Independent financial risk researcher, FinRiskLab.
+
+Research interests: explainable AI, financial risk analytics, graph-based financial auditing, regulatory technology, and evidence-based risk assessment.
+
+- Website: [finrisklab.dev](https://finrisklab.dev)
+- GitHub: [@ZhangLixin0714](https://github.com/ZhangLixin0714)
+
+The repository presents independent work and does not claim employer, institutional, or regulatory endorsement.
